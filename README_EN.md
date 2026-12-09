@@ -282,6 +282,7 @@ otherwise hold BOOT while resetting, or switch to UART0 (GPIO43/44).
 - Optional **MS5611 barometer** since v1.0.1 (`set baro_dev MS5611`) — for altitude
   display and debugging only (Debug panel via `set debug_mode BARO`), **no altitude
   control**
+- 🚧 **Altitude hold / hover: under development, planned for 2027**
 
 > For the first flight with props: **open field, prop guards, plenty of clearance, low and slow**.
 > Pushing the stick forward should tilt the nose **down**. If the direction is reversed, fix the
